@@ -21,3 +21,6 @@ data/output/
 .DS_Store
 .vscode/
 .idea/
+
+# Python version
+.python-version
